@@ -1708,6 +1708,21 @@ h1 em,
   *:before,
   *:after {
     animation-duration: .01ms !important;
+
+     /* Make the background video more visible */
+
+.site-video-background {
+  opacity: 0.8 !important;
+  filter: brightness(1.2) contrast(1.05);
+}
+
+.site-video-overlay {
+  background: linear-gradient(
+    180deg,
+    rgba(5, 10, 18, 0.25),
+    rgba(5, 10, 18, 0.45)
+  ) !important;
+}
     animation-iteration-count: 1 !important;
     transition-duration: .01ms !important;
   }
