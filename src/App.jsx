@@ -46,8 +46,8 @@ export default function App() {
           <motion.div className="hero-name-wrap" initial={{ opacity: 0, y: 35 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 1, delay: .08 }}>
             <div className="name-kicker">HELLO, I'M</div>
             <motion.div className="name-3d" animate={{ y: [0, -8, 0], rotateX: [0, 2, 0], rotateY: [-3, 3, -3] }} transition={{ duration: 7, repeat: Infinity, ease: "easeInOut" }}>
-              <span className="name-depth" aria-hidden="true">SANATH</span>
-              <span className="name-front">SANATH</span>
+              <span className="name-depth" aria-hidden="true">SANATH M</span>
+              <span className="name-front">SANATH M</span>
             </motion.div>
             <motion.div className="hero-role" initial={{ opacity: 0, x: -18 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: .55, duration: .8 }}>
               <span className="role-line" />
@@ -116,10 +116,10 @@ export default function App() {
           <p className="body-copy">Growing through hands-on creative work, collaboration and new perspectives.</p>
         </div>
         <div className="experience-grid">
-          <motion.article className="experience-card wisdom" whileHover={{ y: -9 }} transition={{ duration: .3 }}>
+          <motion.article className="experience-card Wizdom.Ed" whileHover={{ y: -9 }} transition={{ duration: .3 }}>
             <div className="experience-card-bg">W</div>
             <div className="card-top"><span>PART-TIME · MANGALURU</span><Camera /></div>
-            <div className="card-content"><span className="card-label">EDUCATION & DIGITAL CONTENT</span><h3>Wisdom Ed</h3><h4>Content Creator</h4><p>Creating digital content in an education-focused environment, helping information connect with its audience.</p></div>
+            <div className="card-content"><span className="card-label">EDUCATION & DIGITAL CONTENT</span><h3>Wizdom.Ed</h3><h4>Content Creator</h4><p>Creating digital content in an education-focused environment, helping information connect with its audience.</p></div>
             <div className="card-bottom"><span>01 / EXPERIENCE</span><span className="card-symbol">↗</span></div>
           </motion.article>
           <motion.article className="experience-card social" whileHover={{ y: -9 }} transition={{ duration: .3 }}>
