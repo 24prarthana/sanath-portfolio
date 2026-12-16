@@ -210,7 +210,7 @@ export default function App() {
             transition={{ duration: 1.1, delay: .15 }}
           >
             <img
-              src="/sanath-portrait.png"
+              src="/sanath-portrait.jpeg"
               alt="Sanath wearing a black suit"
               className="hero-portrait"
             />
